@@ -1,5 +1,6 @@
 from typing import List
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ConfigDict
+
 
 class CategorySchema(BaseModel):
     """
@@ -16,6 +17,7 @@ class TagSchema(BaseModel):
     name: str | None
 
 class BasePetSchema(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
     """
     Базовая модель для работы с запросами по PET
     """

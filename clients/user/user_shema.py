@@ -1,7 +1,8 @@
-from pydantic import BaseModel, Field, EmailStr
+from pydantic import BaseModel, Field, EmailStr, ConfigDict
 
 
 class UserSchema(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
     """
     Базовая модель пользователя
     """
@@ -14,8 +15,8 @@ class UserSchema(BaseModel):
     phone : str | None
     user_status : int = Field(alias="userStatus")
 
-
 class UpdateUserRequestSchema(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
     """
     Модель для запроса на обновление пользователя
     """
@@ -26,7 +27,7 @@ class UpdateUserRequestSchema(BaseModel):
     email: EmailStr | None
     password: str | None
     phone: str | None
-    user_status: int  | None = Field(alias="userStatus")
+    user_status: int | None = Field(alias="userStatus")
 
 
 class LoginUserRequestSchema(BaseModel):
@@ -37,16 +38,8 @@ class LoginUserRequestSchema(BaseModel):
     password: str
 
 
-class LoginResponseSchema(BaseModel):
-    """
-    модель ответа получаемого при авторизации пользователя
-    """
-    code: int
-    type: str
-    message: str
-
-
 class CreateUserRequestSchema(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
     """
     Модель для запроса на создание пользователя
     """
@@ -63,6 +56,14 @@ class CreateUserRequestSchema(BaseModel):
 class CreateUserResponseSchema(BaseModel):
     """
     Модель ответа на создание пользователя
+    """
+    code: int
+    type: str
+    message: str
+
+class LoginResponseSchema(BaseModel):
+    """
+    модель ответа получаемого при авторизации пользователя
     """
     code: int
     type: str

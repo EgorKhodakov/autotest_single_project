@@ -5,11 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6aca8acb-546c-451e-96e8-58ac436ec68f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/clients/pet/pet_shema.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/store/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/clients/store/store_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_pet.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/traning.py" beforeDir="false" afterPath="$PROJECT_DIR$/traning.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clients/pet/pet_shema.py" beforeDir="false" afterPath="$PROJECT_DIR$/clients/pet/pet_shema.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clients/store/store_schema.py" beforeDir="false" afterPath="$PROJECT_DIR$/clients/store/store_schema.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clients/user/user_shema.py" beforeDir="false" afterPath="$PROJECT_DIR$/clients/user/user_shema.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -89,6 +90,17 @@
       <updated>1773073484486</updated>
     </task>
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
